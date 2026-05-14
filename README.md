@@ -23,5 +23,4 @@ Install dependencies:
 
 `pip install -r requirements.txt`
 
- - Open model_evaluation.py in src/utils and run it
  - Open any notebook in the notebooks/ folder and run the cells.
